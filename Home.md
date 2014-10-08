@@ -2,9 +2,8 @@
 
 ## General tips:
 
---Guide was written with Unix/Linux users in mind.
-
---Useful software: LONI Pipeline, Filezilla, R, and a good text editor. I recommend TextWrangler and/or vim.
+* Guide was written with Unix/Linux users in mind.
+* Useful software: LONI Pipeline, Filezilla, R (with the R Studio IDE), and a good text editor. I recommend TextWrangler and/or vim. 
 
 ## Overall workflow:
 
