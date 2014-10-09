@@ -8,8 +8,13 @@
 
 ## Overall workflow:
 
-1. Go to the LONI IDA website and create a data collection. 
+1. Go to the LONI IDA website and create a data collection.
+
 2. Run IDAGet.pipe to download your data collection.
+
 3. Run NIfTI_convert_organize.pipe to sort this nonsense into subject-specific directories, check for and record duplicate runs of specific imaging protocols, and convert to NIfTI. Each NIfTI file will have an associated "info" text file listing imaging parameters scooped from the DICOM header. This pipe file calls "organize_dicoms_pipeline.sh" and "check_duplicates.sh". 
+
 4. NIfTI_convert_organize.pipe will also generate three additional text files: 1) "IDs_[timestamp].txt", which lists the subject IDs without a header; 2) "ID_paradigm_series_[timestamp].txt", which has a header and three columns: ID, paradgim, and series number; 3) "duplicates_[timestamp].txt", which lists duplicated runs. You will find it helpful to use the ID files to generate your data source lists for subsequent pipeline steps. (See [this gist](https://gist.github.com/allisonjack/2e2f8f60ad1bb1644c4e) for two examples)
+
+5. Next comes quality assurance. We are going to calculate some motion metrics to see who has usable data. To prepare to run rmsdiff (which will let you calculate the DVARS metric as described in Power and colleagues), you need to create two text files consisting of lists of numbers, one running from 1 to the number of volumes in your paradigm, and one running from 0 to one minus the total number of volumes.
 
