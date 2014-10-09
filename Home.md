@@ -4,10 +4,12 @@
 
 * Guide was written with Unix/Linux users in mind.
 * Useful software: LONI Pipeline, Filezilla, R (with the R Studio IDE), and a good text editor. I recommend TextWrangler and/or vim. 
+* You will need to put scripts (*.sh files) somewhere that you have access to them and make sure you can execute them. If you use the terminal to navigate into the directory where these scripts exist and run "chmod 755 *.sh" it will make them executable. 
 
 ## Overall workflow:
 
-1. Go to the LONI IDA website and [create a data collection](http://pipeline.bmap.ucla.edu/learn/user-guide/building-a-workflow/#IDA). 
+1. Go to the LONI IDA website and create a data collection. 
 2. Run IDAGet.pipe to download your data collection.
-3. Run NIfTI_convert_organize.pipe to sort this nonsense into subject-specific directories, check for and record duplicate runs of specific imaging protocols, and convert to NIfTI. Each NIfTI file will have an associated "info" text file listing imaging parameters scooped from the DICOM header.
+3. Run NIfTI_convert_organize.pipe to sort this nonsense into subject-specific directories, check for and record duplicate runs of specific imaging protocols, and convert to NIfTI. Each NIfTI file will have an associated "info" text file listing imaging parameters scooped from the DICOM header. This pipe file calls "organize_dicoms_pipeline.sh" and "check_duplicates.sh". 
+4. NIfTI_convert_organize.pipe will also generate three additional text files: 1) "IDs_[timestamp].txt", which lists the subject IDs without a header; 2) "ID_paradigm_series_[timestamp].txt", which has a header and three columns: ID, paradgim, and series number; 3) "duplicates_[timestamp].txt", which lists duplicated runs. You will find it helpful to use the ID files to generate your data source lists for subsequent pipeline steps. 
 
