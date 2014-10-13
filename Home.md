@@ -5,6 +5,7 @@
 * Guide was written with Unix/Linux users in mind.
 * Useful software: LONI Pipeline, Filezilla, R (with the R Studio IDE), and a good text editor. I recommend TextWrangler and/or vim. 
 * You will need to put scripts (*.sh files) somewhere that you have access to them and make sure you can execute them. If you use the terminal to navigate into the directory where these scripts exist and run "chmod 755 *.sh" it will make them executable. 
+* If you don't know anything about basic UNIX commands, you can get a quick overview [here](http://freeengineer.org/learnUNIXin10minutes.html) or [here](http://www.math.utah.edu/lab/unix/unix-commands.html).
 
 ## Overall workflow:
 
