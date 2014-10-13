@@ -20,4 +20,6 @@
 
 6. Run rmsdiff_b4_prestats.pipe. This pipe file calls mcflirt_script.sh and rmsdiff_b4_prestats.sh. First, it runs FSL's MCFLIRT (motion correction/linear image registration tool), which generates matrices with motion parameters that are needed for the next step. Then FSL's rmsdiff is run. You will end up with a three-column file for each individual participant, listing participant ID and both RMS values for each timepoint.
 
+7. Run 
+
 7. You can analyze the RMS values outside of LONI pipeline using any standard statistical software, but I will describe how I use R to complete this task. Use [this gist](https://gist.github.com/allisonjack/bb54a67196cb394cd63d) to combine all your subject-specific RMS files into one large text file. If you have created this file remotely, use Filezilla to pull "rms.txt" to your local computer. Then use 
