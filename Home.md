@@ -28,4 +28,4 @@
 
 9. Get skullstripped brains (T2 weighted and MPRAGE) with gold-standard manual correction from Desiree (with Elizabeth's UW group).
 
-9. Time to run prestatistics processing. Use the workflow update_fsf_prestats.pipe, which calls create_prestats_fsf.sh.
+9. Time to run prestatistics processing. Use the workflow update_fsf_prestats.pipe, which calls create_prestats_fsf.sh and the template design file PRESTATS.fsf.
