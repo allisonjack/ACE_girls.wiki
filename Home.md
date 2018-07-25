@@ -27,6 +27,6 @@
 
 8. You can analyze the RMS and motion outlier values outside of LONI pipeline using any standard statistical software, but I will describe how I use R to complete this task. Use [this gist](https://gist.github.com/allisonjack/bb54a67196cb394cd63d) to combine all your subject-specific RMS files into one large text file. If you have created this file remotely, use Filezilla to pull "rms.txt" to your local computer. You will also need the motion_outliers_count_[timestamp].txt file. Then use motion_metrics.R to generate summary statistics on your motion data. You can also use the script to filter participants on particular motion cutoffs. 
 
-9. Get skullstripped brains (T2 weighted and MPRAGE) with gold-standard manual correction from Desiree (with Elizabeth's UW group).
+9. Get skullstripped brains (T2 weighted and MPRAGE) from the server or run FSL's bet.
 
 9. Time to run prestatistics processing. Use the workflow update_fsf_prestats.pipe, which calls create_prestats_fsf.sh and the template design file PRESTATS.fsf.
